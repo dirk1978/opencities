@@ -311,6 +311,12 @@
       "license": "CC BY 4.0",
       "url": "https://www.icgc.cat/en/Geoinformation-and-Maps/Online-services-Geoservices/WMS-Orthoimages/WMS-Territorial-Orthophoto",
       "used": "Aerial photos"
+    },
+    {
+      "name": "dirk1978",
+      "license": "MIT",
+      "url": "https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/montjuic.mjs",
+      "used": "Shape of Palau Nacional"
     }
   ]
 }
