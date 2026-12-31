@@ -418,6 +418,12 @@ export const PHOTOS = {
     at: satellite(["S2A_MSIL2A_20181128T052141_R062_T43PFN_20201008T222022"], { range: "0,2600", gamma: 1.6 }),
     source: { name: "Contains modified Copernicus Sentinel data 2018", license: "Copernicus Sentinel data terms (free, full and open)", url: "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice" },
   },
+  // Only around Yr Wyddfa, the Glyderau and Beddgelert. July 12, 2026 had no clouds, and the grass was green. In early June it was still brown.
+  eryri: {
+    country: "gb", area: [52.98, -4.22, 53.18, -3.9],
+    at: satellite(["S2B_MSIL2A_20260712T112109_R037_T30UVD_20260712T133747"], { range: "1000,4000", gamma: 1.6 }),
+    source: { name: "Contains modified Copernicus Sentinel data 2026", license: "Copernicus Sentinel data terms (free, full and open)", url: "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice" },
+  },
   // Only around Exmoor. June 23, 2020 had no clouds, the fields were green and the heather was dark. In a dry August the fields are brown.
   exmoor: {
     country: "gb", area: [51.0, -3.9, 51.3, -3.4],

@@ -53,6 +53,8 @@ export const palmsIn = (center) => cityAt(center)?.palms ?? null;
 
 /** The streets whose shops stand back under the floors above them. */
 export const arcadesIn = (center) => cityAt(center)?.arcades ?? [];
+/** How a park's streams are drawn: `loose` is how far one may lie from the map's own line, in half meters, and `long` cuts it into pieces of so many corners. A park with thousands of streams opens faster with fewer corners in shorter pieces. */
+export const streamsIn = (center) => ({ loose: 2, long: Infinity, ...cityAt(center)?.streams });
 /** Squares whose 3D model has its own benches and bins, as outlines of [latitude, longitude], so roaming doesn't add them again. */
 export const furnishedIn = (center) => cityAt(center)?.furnished ?? [];
 /** A city's own list of its litter bins, in place of the map's. */

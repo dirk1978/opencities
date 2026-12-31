@@ -1,0 +1,169 @@
+{
+  "id": "gb/eryri-snowdonia",
+  "name": "Eryri (Snowdonia)",
+  "region": "Wales",
+  "country": "United Kingdom",
+  "names": {
+    "zh": {
+      "name": "Parc Cenedlaethol Eryri",
+      "region": "威尔士"
+    },
+    "es": {
+      "name": "Eryri (Snowdonia)",
+      "region": "Gales"
+    },
+    "fr": {
+      "name": "Eryri (Snowdonia)",
+      "region": "Pays de Galles"
+    },
+    "ja": {
+      "name": "Parc Cenedlaethol Eryri",
+      "region": "ウェールズ"
+    },
+    "de": {
+      "name": "Eryri (Snowdonia)",
+      "region": "Wales"
+    },
+    "pt": {
+      "name": "Eryri (Snowdonia)",
+      "region": "País de Gales"
+    },
+    "it": {
+      "name": "Eryri (Snowdonia)",
+      "region": "Galles"
+    },
+    "ko": {
+      "name": "Parc Cenedlaethol Eryri",
+      "region": "웨일스"
+    },
+    "hi": {
+      "name": "Parc Cenedlaethol Eryri",
+      "region": "वेल्स"
+    },
+    "pl": {
+      "name": "Eryri (Snowdonia)",
+      "region": "Walia"
+    },
+    "ru": {
+      "name": "Parc Cenedlaethol Eryri",
+      "region": "Уэльс"
+    },
+    "he": {
+      "name": "Parc Cenedlaethol Eryri",
+      "region": "וויילס"
+    },
+    "fi": {
+      "name": "Eryri (Snowdonia)",
+      "region": "Wales"
+    },
+    "ar": {
+      "name": "Parc Cenedlaethol Eryri",
+      "region": "ويلز"
+    },
+    "id": {
+      "name": "Eryri (Snowdonia)",
+      "region": "Wales"
+    },
+    "tr": {
+      "name": "Eryri (Snowdonia)",
+      "region": "Galler"
+    },
+    "vi": {
+      "name": "Eryri (Snowdonia)",
+      "region": "Wales"
+    },
+    "ne": {
+      "name": "Parc Cenedlaethol Eryri",
+      "region": "वेल्स"
+    },
+    "th": {
+      "name": "Parc Cenedlaethol Eryri",
+      "region": "ประเทศเวลส์"
+    }
+  },
+  "kind": "park",
+  "center": [
+    53.078,
+    -4.06
+  ],
+  "reach": 8000,
+  "population": null,
+  "populationSource": null,
+  "qualifies": "Eryri (Snowdonia) is a protected national or major park.",
+  "osm": "relation/287245",
+  "wikidata": "Q20888920",
+  "style": "eryri-snowdonia",
+  "maintainers": [
+    "dirk1978"
+  ],
+  "photos": [
+    1600,
+    3680,
+    8400
+  ],
+  "counts": {
+    "mapped": 3037,
+    "drawn": 3037,
+    "recorded": 2834,
+    "floors": 2,
+    "guessed": 201,
+    "sections": 874,
+    "bridges": 8,
+    "trees": 77419,
+    "mappedTrees": 77469
+  },
+  "relief": 772,
+  "built": "2026-12-29",
+  "added": "2026-12-29",
+  "view": {
+    "at": [
+      53.0705,
+      -4.07
+    ],
+    "facing": 245,
+    "distance": 3400,
+    "rise": 0.2
+  },
+  "walk": { "at": [53.07137, -4.03943], "facing": 263, "rise": -0.12 },
+  "landmarks": [
+    {"id":"n8755297244","name":"Yr Wyddfa (Snowdon)","wikidata":"Q217142","names":{"zh":"斯诺登山","es":"Snowdon","fr":"Mont Snowdon","ja":"スノードン山","de":"Snowdon","it":"Snowdon","ko":"스노든산","pl":"Snowdon","ru":"Сноудон","he":"סנודון","fi":"Snowdon","ar":"سنودن","id":"Snowdon"}},
+    {"id":"n29580544","name":"Tryfan","wikidata":"Q3405438","names":{"zh":"特瑞凡峰","ja":"トリヴァン","de":"Tryfan"}},
+    {"id":"w886457626","name":"Dolbadarn Castle","wikidata":"Q2078555","names":{"zh":"多巴达恩城堡","es":"Castillo Dolbadarn","fr":"Château de Dolbadarn","ja":"ドルバダーン城","de":"Dolbadarn Castle","it":"Castello di Dolbadarn","ko":"돌바단성","pl":"Dolbadarn","ru":"Замок Долбадарн","he":"טירת דולבדארן","fi":"Dolbadarnin linna","tr":"Dolbadarn Kalesi"}},
+    {"id":"r2904837","name":"Welsh Slate Museum","wikidata":"Q1967708","names":{"zh":"威尔士国家板岩博物馆","fr":"National Slate Museum","ja":"国立スレート博物館","de":"National Slate Museum","ru":"Национальный музей шифера","he":"מוזיאון הלווחה הלאומי","vi":"Bảo tàng Đá phiến Quốc gia"}},
+    {"id":"w352159481","name":"St Mary's Church, Beddgelert","wikidata":"Q16983951","names":{}}
+  ],
+  "private": ["w362438532"],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "The mountains beyond the map"
+    },
+    {
+      "name": "Welsh Government, LiDAR 1 m (2020 to 2023), edited by OpenCities",
+      "license": "OGL-UK-3.0",
+      "url": "https://datamap.gov.wales/layers/geonode:welsh_government_lidar_tile_catalogue_2020_2023",
+      "notice": "Contains public sector information licensed under the Open Government Licence v3.0. © Crown copyright, Welsh Government",
+      "used": "Bare ground, heights and shapes of roofs, and positions and heights of trees"
+    },
+    {
+      "name": "Shape of Dolbadarn Castle, made from the Welsh Government's laser scan and OpenStreetMap",
+      "license": "ODbL-1.0",
+      "url": "https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/dolbadarn.mjs",
+      "used": "Shape of Dolbadarn Castle"
+    },
+    {
+      "name": "Contains modified Copernicus Sentinel data 2026",
+      "license": "Copernicus Sentinel data terms (free, full and open)",
+      "url": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "used": "Aerial photos"
+    }
+  ]
+}

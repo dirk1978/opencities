@@ -1,0 +1,149 @@
+{
+ "id": "w352159481",
+ "name": "St Mary's Church",
+ "by": "dirk1978",
+ "facts": {
+  "height": {
+   "value": 14.3,
+   "source": "https://datamap.gov.wales/layers/geonode:welsh_government_lidar_tile_catalogue_2020_2023",
+   "checked": "2026-12-29"
+  }
+ },
+ "shapeSources": [
+  "https://datamap.gov.wales/layers/geonode:welsh_government_lidar_tile_catalogue_2020_2023"
+ ],
+ "notes": "The nave, the gable on the north side, the bellcote, the porch and the lean-to were read from the laser scan, with their gutters and ridges. The height is the top of the bellcote. Colors and windows are estimates.",
+ "sections": [
+  {
+   "outline": [
+    [
+     53.0109734,
+     -4.1018782
+    ],
+    [
+     53.0110676,
+     -4.101523
+    ],
+    [
+     53.0111498,
+     -4.1015832
+    ],
+    [
+     53.0110556,
+     -4.1019384
+    ]
+   ],
+   "top": 10,
+   "roof": "gable",
+   "roofHeight": 4.5,
+   "wall": "#7b7872",
+   "roofColor": "#565a63",
+   "windows": "separate"
+  },
+  {
+   "outline": [
+    [
+     53.0110435,
+     -4.101799
+    ],
+    [
+     53.0110826,
+     -4.1016515
+    ],
+    [
+     53.0111739,
+     -4.1017184
+    ],
+    [
+     53.0111347,
+     -4.1018659
+    ]
+   ],
+   "top": 10,
+   "roof": "gable",
+   "roofHeight": 4.5,
+   "wall": "#7b7872",
+   "roofColor": "#565a63",
+   "windows": "separate"
+  },
+  {
+   "outline": [
+    [
+     53.011003,
+     -4.1019146
+    ],
+    [
+     53.0110121,
+     -4.1018804
+    ],
+    [
+     53.0110301,
+     -4.1018937
+    ],
+    [
+     53.0110211,
+     -4.1019278
+    ]
+   ],
+   "top": 14.3,
+   "roof": "gable",
+   "roofHeight": 1.1,
+   "wall": "#7b7872",
+   "roofColor": "#565a63",
+   "windows": "none"
+  },
+  {
+   "outline": [
+    [
+     53.0109847,
+     -4.1019501
+    ],
+    [
+     53.0109989,
+     -4.1018969
+    ],
+    [
+     53.0110243,
+     -4.1019155
+    ],
+    [
+     53.0110102,
+     -4.1019688
+    ]
+   ],
+   "top": 4,
+   "roof": "gable",
+   "roofHeight": 1.5,
+   "wall": "#7b7872",
+   "roofColor": "#565a63",
+   "windows": "none"
+  },
+  {
+   "outline": [
+    [
+     53.0111237,
+     -4.1016816
+    ],
+    [
+     53.0111491,
+     -4.101586
+    ],
+    [
+     53.0111738,
+     -4.1016041
+    ],
+    [
+     53.0111484,
+     -4.1016997
+    ]
+   ],
+   "top": 2.8,
+   "roof": "slope",
+   "roofHeight": 0.7,
+   "wall": "#7b7872",
+   "roofColor": "#565a63",
+   "windows": "none",
+   "slopeToward": 336
+  }
+ ]
+}

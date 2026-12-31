@@ -1,0 +1,14 @@
+{
+  "about": "The mountains around Yr Wyddfa, whose photo is from a satellite, so little of it shows by the roads: gray and white cottages under blue-gray and purple Welsh slate, dark volcanic crags, and grass in summer.",
+  "walls": ["#8a8a88", "#e6e3db", "#7b7c7d", "#a09c93", "#d9d6cd", "#6e7073"],
+  "roofs": ["#5b5e69", "#66636f", "#50545d"],
+  "ground": "#868b6d",
+  "road": "#5e5f61",
+  "green": "#58783d",
+  "tiles": ["#555963", "#605e69", "#4b4f58"],
+  "wild": "#64733f",
+  "country": true,
+  "rock": "#74736f",
+  "clear": 30000,
+  "photo": 0.45
+}

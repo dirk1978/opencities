@@ -1,0 +1,98 @@
+{
+ "id": "w68433335",
+ "name": "Hafod Eryri",
+ "by": "dirk1978",
+ "facts": {
+  "height": {
+   "value": 6,
+   "source": "https://datamap.gov.wales/layers/geonode:welsh_government_lidar_tile_catalogue_2020_2023",
+   "checked": "2026-12-29"
+  }
+ },
+ "shapeSources": [
+  "https://datamap.gov.wales/layers/geonode:welsh_government_lidar_tile_catalogue_2020_2023",
+  "https://www.newsteelconstruction.com/wp/ssda-2009-hafod-eryri-snowdonia-national-park/"
+ ],
+ "notes": "The roof falls from the side of the summit to the west, as the laser scan shows it. Heights are above the sloping ground's average, so the west wall looks taller and the east wall lower. Colors are estimates.",
+ "sections": [
+  {
+   "outline": [
+    [
+     53.0682064,
+     -4.0766734
+    ],
+    [
+     53.0681223,
+     -4.0766513
+    ],
+    [
+     53.0680957,
+     -4.0766502
+    ],
+    [
+     53.0680751,
+     -4.0766493
+    ],
+    [
+     53.0680594,
+     -4.0766727
+    ],
+    [
+     53.068046,
+     -4.0767008
+    ],
+    [
+     53.0680319,
+     -4.0767305
+    ],
+    [
+     53.0680243,
+     -4.0767465
+    ],
+    [
+     53.0680296,
+     -4.0767782
+    ],
+    [
+     53.068036,
+     -4.0768169
+    ],
+    [
+     53.0681746,
+     -4.0768477
+    ],
+    [
+     53.068225,
+     -4.0768686
+    ],
+    [
+     53.0682628,
+     -4.0768504
+    ],
+    [
+     53.0682822,
+     -4.0768289
+    ],
+    [
+     53.0683015,
+     -4.0767573
+    ],
+    [
+     53.0683043,
+     -4.0767223
+    ],
+    [
+     53.0682597,
+     -4.0766902
+    ]
+   ],
+   "top": 6,
+   "roof": "slope",
+   "roofHeight": 3,
+   "slopeToward": 258,
+   "wall": "#6f6e6b",
+   "roofColor": "#77766f",
+   "windows": "bands"
+  }
+ ]
+}
