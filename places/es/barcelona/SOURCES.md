@@ -449,3 +449,11 @@ and [Txllxt TxllxT’s view of the fountain](https://commons.wikimedia.org/wiki/
 helped check the colors and silhouettes. Both Commons photos are CC BY-SA
 4.0. No imagery is included. The sections are simple, with estimated
 roof pitches, opening widths, heights and colors. Checked 2026-12-29.
+
+## Three landmarks on Montjuïc
+
+`node site/scripts/art/montjuic.mjs palau USERNAME` (or `jordi`, `castle`) draws the Palau Nacional, the Palau Sant Jordi and Montjuïc Castle.
+
+- **Plans and heights:** the laser scans of 2022 of the Institut Cartogràfic i Geològic de Catalunya (ICGC), CC BY 4.0.
+- **Colors:** its aerial photo of 2025, CC BY 4.0.
+- **Estimated:** what a scan from above can't see, such as windows, columns, moldings, the gate and the sentry boxes.
